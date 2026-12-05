@@ -1,0 +1,7 @@
+﻿Madhesia_hartes,Numri_nyjeve,Algoritmi,Koha_ms,Memoria_peak_KB,Nyje_te_zgjeruara,Kosto_rruges
+10x10,100,Dijkstra,4.833,11.34,55,9
+10x10,100,A*,1.171,8.1,10,9
+32x32,1024,Dijkstra,16.369,97.49,521,31
+32x32,1024,A*,6.909,56.27,32,31
+100x100,10000,Dijkstra,185.83,1071.22,5049,99
+100x100,10000,A*,36.727,460.38,100,99
