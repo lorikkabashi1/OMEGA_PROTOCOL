@@ -106,23 +106,4 @@ Grafikët janë te `results/performance_graphs/`, ndërsa tabelat dhe shpjegimet
 - Sjellja e armikut dhe Minimax janë modele të thjeshtuara për demonstrim.
 - Metrikat e cilësisë së misionit duhet të maten në eksperimente të dedikuara.
 
-## Struktura e pritshme
 
-```text
-OMEGA-PROTOCOL/
-├── algorithms/
-├── environment/
-├── robots/
-├── enemies/
-├── simulation/
-├── tests/
-├── results/
-├── docs/
-├── demo/
-├── main.py
-├── benchmark.py
-├── minimax_benchmark.py
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
