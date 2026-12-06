@@ -3,10 +3,6 @@
 
 OMEGA PROTOCOL është projekt edukativ në Python që modelon një mjedis si graf të ponderuar. Tre robotë me role të ndryshme eksplorojnë dhoma, planifikojnë rrugë, ndajnë detyra, menaxhojnë kapacitetin e bartjes dhe reagojnë ndaj një armiku dhe ngjarjeve dinamike.
 
-**Lënda:** Dizajni dhe Analiza e Algoritmeve  
-**Profesori:** Avni Rexhepi  
-**Asistenti:** Adrian Ymeri
-
 ## Përmbajtja e repository-t
 
 - `algorithms/` – Dijkstra, A*, caktimi Greedy i detyrave, koordinimi me rezervime, Knapsack, Minimax dhe Alpha-Beta.
